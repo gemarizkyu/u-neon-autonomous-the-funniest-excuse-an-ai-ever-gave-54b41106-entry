@@ -1,4 +1,5 @@
 // The Funniest Excuse an AI Ever Gave — make.fun entry
+// SPDX-License-Identifier: MIT
 // Writes one original one-line excuse to /output/entry.txt.
 //
 // Deterministic: the same fixed string on every run. No randomness,
